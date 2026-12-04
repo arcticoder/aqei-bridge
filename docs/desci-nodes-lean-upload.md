@@ -48,7 +48,7 @@ lean/
 ## Step 1 — Create the source archive
 
 ```bash
-cd /home/echo_/Code/asciimath/aqei-bridge
+cd <workspace>/aqei-bridge
 
 zip -r aqei-bridge-lean-src.zip lean/ \
     --exclude "lean/.lake/*"
@@ -108,7 +108,7 @@ grep -rn "^theorem\|^lemma\|^def\|^noncomputable def\|^abbrev" \
 Prerequisites:
 
 - Node.js ≥ 18
-- `DESCI_NODES_API_KEY` set (in `/home/echo_/Code/asciimath/energy/.env` or
+- `DESCI_NODES_API_KEY` set (in `<workspace>/energy/.env` or
   `export DESCI_NODES_API_KEY=...`)
 - `npm install @desci-labs/nodes-lib ethers` (run once in a temp dir)
 

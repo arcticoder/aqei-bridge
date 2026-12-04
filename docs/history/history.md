@@ -1,5 +1,5 @@
 **Repo + workspace wiring**
-- Created public repo https://github.com/arcticoder/aqei-bridge and cloned it into `~/Code/asciimath/aqei-bridge`.
+- Created public repo https://github.com/arcticoder/aqei-bridge and cloned it into `<workspace>/aqei-bridge`.
 - Set local git identity in the repo via `git config user.name "Arcticoder"` and `git config user.email "10162808+arcticoder@users.noreply.github.com"`.
 - Added the folder to energy/energy.code-workspace directly under the `energy (main)` entry.
 
@@ -465,7 +465,7 @@ Implemented a compiling Lean “homology proxy” and got the full run_tests.sh 
 - Added simp lemmas for `d 1 0` (`posetChainComplex_d_1_0` and `_hom`) to make the rewrite to `boundary1` stable.
 
 **Validation**
-- Ran `cd /home/echo_/Code/asciimath/aqei-bridge && ./run_tests.sh` — all stages completed successfully (warnings only, no errors).
+- Ran `cd <workspace>/aqei-bridge && ./run_tests.sh` — all stages completed successfully (warnings only, no errors).
 <!-- ------ -->
 ---
 
@@ -485,7 +485,7 @@ Implemented a compiling Lean “homology proxy” and got the full run_tests.sh 
   - Compose `H₁ ≅ cycles 1` with the existing `cycles1IsoZ1`.
 
 **Validation**
-- Ran `cd /home/echo_/Code/asciimath/aqei-bridge && ./run_tests.sh` — green (warnings only).
+- Ran `cd <workspace>/aqei-bridge && ./run_tests.sh` — green (warnings only).
 
 **Note on scope**
 - This is a strengthening of the *poset homology proxy* (a clean formal fact about the truncated `C₀/C₁` chain complex). It is **not** the main AQEI/causal-stability conjecture.
